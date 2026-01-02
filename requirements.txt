@@ -1,0 +1,21 @@
+# Speech Recognition (optional - not compatible with Python 3.13+)
+# SpeechRecognition==3.10.0
+# pyaudio==0.2.14
+
+# AI/NLP
+openai==1.6.1
+google-generativeai==0.3.2
+
+# Text-to-Speech
+gTTS==2.5.0
+edge-tts==6.1.9
+
+# Code Analysis
+astor==0.8.1
+
+# Web Interface
+flask==3.0.0
+flask-cors==4.0.0
+
+# Utilities
+python-dotenv==1.0.0
